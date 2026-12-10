@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Notice Board</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+        header {
+            background-color: #1e3a5f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #162b44;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            color: #1e3a5f;
+            border-bottom: 2px solid #1e3a5f;
+            padding-bottom: 10px;
+        }
+
+        article {
+            background-color: #eef3f8;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 5px solid #1e3a5f;
+        }
+
+        article h3 {
+            margin-top: 0;
+            color: #1e3a5f;
+        }
+
+        aside {
+            background-color: #fff3cd;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        aside h2 {
+            margin-top: 0;
+        }
+
+        aside p {
+            color: #1e3a5f;
+            font-size: 16px;
+        }
+
+        footer {
+            background-color: #162b44;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏫 Campus Notice Board</h2>
+        <p>Welcome to our College Information Portal</p>
+
+        <nav class="link">
+            <a href="#home">Home</a>
+            <a href="#notices">Notices</a>
+            <a href="#events">Events</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <section id="notices">
+            <h2>📢 Latest Notices</h2>
+
+            <article>
+                <h3>Exam Registration</h3>
+                <p>
+                    Exam registration starts from Monday.
+                    Students are requested to complete
+                    the registration on time.
+                </p>
+                <p><strong>Date:</strong> 10 December 2026</p>
+            </article>
+
+            <article>
+                <h3>College Holiday</h3>
+                <p>
+                    The college will remain closed on Friday
+                    due to a public holiday.
+                </p>
+                <p><strong>Date:</strong> 12 December 2026</p>
+            </article>
+        </section>
+
+        <section id="events">
+            <h2>🎉 Upcoming Events</h2>
+
+            <article>
+                <h3>Guest Lecture</h3>
+                <p><strong>Date:</strong> 15 December 2026</p>
+                <p>
+                    Topic: Latest Technologies in
+                    Software Development.
+                </p>
+            </article>
+
+            <article>
+                <h3>Sports Day</h3>
+                <p><strong>Date:</strong> 20 December 2026</p>
+                <p>
+                    Annual sports competitions will be
+                    conducted on campus.
+                </p>
+            </article>
+        </section>
+
+        <aside>
+            <h2>🔗 Important Links</h2>
+
+            <p>📚 Exam Cell</p>
+            <p>📖 College Library</p>
+            <p>💻 Student Portal</p>
+            <p>📋 Examination Results</p>
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+        <p>© 2026 Campus Notice Board | All Rights Reserved</p>
+        <p>Email: college@example.com</p>
+        <p>Contact: +91 9876543210</p>
+    </footer>
+
+</body>
+</html>
