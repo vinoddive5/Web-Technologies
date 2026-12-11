@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Learning Dashboard</title>
+
+    <link rel="icon" href="./Glossy_Bravino_Institute_Emblem.png">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+
+        .header {
+            background-color: #172554;
+            color: white;
+            padding: 20px 50px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .menu {
+            display: flex;
+            gap: 35px;
+        }
+
+        .menu-item {
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .menu-item:hover {
+            color: #93c5fd;
+        }
+
+        /* Dashboard */
+
+        .dashboard {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* Profile */
+
+        .profile {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .profile-details {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .student-name {
+            font-size: 23px;
+            font-weight: bold;
+            color: #172554;
+        }
+
+        .student-role {
+            color: #666;
+            font-size: 15px;
+        }
+
+        .batch {
+            color: #555;
+            font-size: 14px;
+        }
+
+        .status {
+            background-color: #dcfce7;
+            color: #15803d;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Statistics */
+
+        .statistics {
+            margin-top: 35px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #172554;
+        }
+
+        .stats-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .stat-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Technical Skills */
+
+        .skills-section {
+            margin-top: 35px;
+        }
+
+        .skills-container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .skill {
+            background-color: #dbeafe;
+            color: #1e40af;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Notification */
+
+        .notification {
+            background-color: #eff6ff;
+            color: #1e40af;
+            padding: 18px;
+            margin-top: 30px;
+            border-left: 5px solid #2563eb;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        /* Footer */
+
+        .footer {
+            background-color: #172554;
+            color: white;
+            padding: 20px;
+            margin-top: 35px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .footer-text {
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 600px) {
+
+            .header {
+                padding: 20px;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .menu {
+                gap: 20px;
+            }
+
+            .stats-container {
+                flex-direction: column;
+            }
+
+            .profile {
+                gap: 15px;
+            }
+
+            .dashboard {
+                margin: 15px auto;
+                padding: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <div class="logo">
+            BRAVINO
+        </div>
+
+        <div class="menu">
+
+            <span class="menu-item">
+                Dashboard
+            </span>
+
+            <span class="menu-item">
+                Courses
+            </span>
+
+            <span class="menu-item">
+                Profile
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="dashboard">
+
+
+        <div class="profile">
+
+            <div class="profile-details">
+
+                <span class="student-name">
+                    Vinod Dive
+                </span>
+
+                <span class="student-role">
+                    .Net Developer
+                </span>
+
+                <span class="batch">
+                    Batch : .Net
+                </span>
+
+            </div>
+
+            <span class="status">
+                ACTIVE
+            </span>
+
+        </div>
+
+
+        <div class="statistics">
+
+            <div class="section-title">
+                Learning Statistics
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+
+                    <span class="stat-number">
+                        16
+                    </span>
+
+                    <span class="stat-label">
+                        Total Courses
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <span class="stat-number">
+                        8
+                    </span>
+
+                    <span class="stat-label">
+                        Completed
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <span class="stat-number">
+                        4
+                    </span>
+
+                    <span class="stat-label">
+                        Pending
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="skills-section">
+
+            <div class="section-title">
+                Technical Skills
+            </div>
+
+            <div class="skills-container">
+
+                <span class="skill">
+                    ASP.Net MVC
+                </span>
+
+                <span class="skill">
+                    HTML
+                </span>
+
+                <span class="skill">
+                    CSS
+                </span>
+
+                <span class="skill">
+                    JavaScript
+                </span>
+
+                <span class="skill">
+                    SQL
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="notification">
+
+            New Advanced Module is available. Keep learning!
+
+        </div>
+
+
+        <div class="footer">
+
+            <span class="footer-text">
+                KEEP LEARNING • KEEP GROWING
+            </span>
+
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>
