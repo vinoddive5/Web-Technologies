@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Timetable</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        h2 {
+            text-align: center;
+            color: brown;
+            margin-top: 40px;
+        }
+
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            text-align: center;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 18px;
+        }
+
+        th {
+            background-color: brown;
+            color: white;
+            font-size: 17px;
+        }
+
+        td {
+            font-size: 15px;
+        }
+
+        tr:hover {
+            background-color: #f2e6dc;
+        }
+
+        .lunch {
+            background-color: lightyellow;
+            font-weight: bold;
+            color: brown;
+        }
+
+        .time {
+            font-weight: bold;
+            background-color: #f0e5df;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>College Timetable</h2>
+
+    <table>
+
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+        </tr>
+
+        <tr>
+            <td class="time">9 AM - 10 AM</td>
+            <td>HTML</td>
+            <td>C#</td>
+            <td>SQL</td>
+        </tr>
+
+        <tr>
+            <td class="time">10 AM - 11 AM</td>
+            <td>CSS</td>
+            <td>ASP.NET</td>
+            <td>JavaScript</td>
+        </tr>
+
+        <tr>
+            <td class="time">11 AM - 12 PM</td>
+            <td colspan="3" class="lunch">Lunch Break</td>
+        </tr>
+
+        <tr>
+            <td class="time">12 PM - 1 PM</td>
+            <td>JavaScript</td>
+            <td>SQL</td>
+            <td>HTML</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
