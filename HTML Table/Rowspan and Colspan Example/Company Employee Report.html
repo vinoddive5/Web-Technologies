@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e293b;
+        }
+
+        table {
+            width: 70%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th {
+            background-color: #263c68;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #eaf0f8;
+        }
+
+        .total {
+            background-color: #dbeafe;
+            color: #1e3a8a;
+            font-weight: bold;
+        }
+
+        tbody tr:hover {
+            background-color: #dbeafe;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Employee Management</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Employee ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Vinod</td>
+                <td>IT</td>
+                <td>20000</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Rahul</td>
+                <td>HR</td>
+                <td>25000</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Pooja</td>
+                <td>Testing</td>
+                <td>28000</td>
+            </tr>
+
+            <tr class="total">
+                <td colspan="2">Total Employees</td>
+                <td colspan="2">3</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
