@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marksheet</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #243b55;
+        }
+
+        table {
+            width: 85%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .heading {
+            background-color: #243b55;
+            color: white;
+            font-size: 22px;
+        }
+
+        .subheading {
+            background-color: #dce6f1;
+        }
+
+        .student {
+            background-color: #e8f5e9;
+            font-weight: bold;
+        }
+
+        .total {
+            background-color: #fff3cd;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Marksheet</h2>
+
+    <table>
+
+        <tr>
+            <th colspan="9" class="heading">
+                ABC College - Examination Marksheet
+            </th>
+        </tr>
+
+        <tr class="subheading">
+            <th rowspan="2">Roll No</th>
+            <th rowspan="2">Student Name</th>
+            <th colspan="4">Theory Marks</th>
+            <th colspan="2">Practical Marks</th>
+            <th rowspan="2">Total</th>
+        </tr>
+
+        <tr class="subheading">
+            <th>C#</th>
+            <th>SQL</th>
+            <th>HTML</th>
+            <th>ASP.NET</th>
+            <th>Programming</th>
+            <th>Database</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Vinod</td>
+            <td>85</td>
+            <td>90</td>
+            <td>88</td>
+            <td>82</td>
+            <td>45</td>
+            <td>48</td>
+            <td class="total">438</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Urvashi</td>
+            <td>80</td>
+            <td>85</td>
+            <td>90</td>
+            <td>88</td>
+            <td>46</td>
+            <td>47</td>
+            <td class="total">436</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Bhushan</td>
+            <td>75</td>
+            <td>80</td>
+            <td>85</td>
+            <td>90</td>
+            <td>44</td>
+            <td>46</td>
+            <td class="total">420</td>
+        </tr>
+
+        <tr class="student">
+            <td colspan="8">Highest Total Marks</td>
+            <td>438</td>
+        </tr>
+
+        <tr class="total">
+            <td colspan="8">Percentage (Vinod)</td>
+            <td>87.6%</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
