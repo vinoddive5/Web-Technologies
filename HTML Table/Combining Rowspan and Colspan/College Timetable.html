@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Timetable</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #243b55;
+        }
+
+        table {
+            width: 90%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .main-heading {
+            background-color: #243b55;
+            color: white;
+            font-size: 22px;
+        }
+
+        .day-heading {
+            background-color: #dce6f1;
+        }
+
+        .lunch {
+            background-color: #ffe0b2;
+            font-weight: bold;
+            writing-mode: vertical-rl;
+        }
+
+        .practical {
+            background-color: #d5f5e3;
+        }
+
+        .break {
+            background-color: #fce4ec;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>College Weekly Timetable</h2>
+
+    <table>
+
+        <tr>
+            <th colspan="6" class="main-heading">
+                ABC College - Weekly Timetable
+            </th>
+        </tr>
+
+        <tr class="day-heading">
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+
+        <tr>
+            <th>9:00 - 10:00</th>
+            <td>C#</td>
+            <td>HTML</td>
+            <td>SQL</td>
+            <td>JavaScript</td>
+            <td>ASP.NET</td>
+        </tr>
+
+        <tr>
+            <th>10:00 - 11:00</th>
+            <td>SQL</td>
+            <td>C#</td>
+            <td>HTML</td>
+            <td>ASP.NET</td>
+            <td>JavaScript</td>
+        </tr>
+
+        <tr>
+            <th>11:00 - 12:00</th>
+            <td colspan="5" class="break">
+                Short Break
+            </td>
+        </tr>
+
+        <tr>
+            <th>12:00 - 1:00</th>
+            <td>ASP.NET</td>
+            <td>SQL</td>
+            <td>C#</td>
+            <td>HTML</td>
+            <td>JavaScript</td>
+        </tr>
+
+        <tr>
+            <th>1:00 - 2:00</th>
+            <td rowspan="2" class="lunch">
+                Lunch Break
+            </td>
+            <td rowspan="2" class="lunch">
+                Lunch Break
+            </td>
+            <td rowspan="2" class="lunch">
+                Lunch Break
+            </td>
+            <td rowspan="2" class="lunch">
+                Lunch Break
+            </td>
+            <td rowspan="2" class="lunch">
+                Lunch Break
+            </td>
+        </tr>
+
+        <tr>
+            <th>2:00 - 3:00</th>
+        </tr>
+
+        <tr>
+            <th>3:00 - 4:00</th>
+            <td colspan="2" class="practical">
+                C# Practical
+            </td>
+            <td colspan="3" class="practical">
+                Web Development Practical
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
