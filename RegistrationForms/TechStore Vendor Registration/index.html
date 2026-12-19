@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore Vendor Registration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 16px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #e8f0fe;
+        }
+
+        .container {
+            max-width: 520px;
+            margin: 0 auto;
+            padding: 30px 32px 36px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        h1 {
+            margin: 0;
+            text-align: center;
+            font-size: 40px;
+            letter-spacing: 1px;
+            color: #0a66c2;
+        }
+
+        .subtitle {
+            margin: 8px 0 24px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #777;
+        }
+
+        label {
+            display: block;
+            margin: 14px 0 6px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            font-size: 17px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            background: #fff;
+            color: #222;
+        }
+
+        input::placeholder {
+            color: #777;
+        }
+
+        input:focus {
+            outline: none;
+            border: 2px solid #000;
+            padding: 13px;
+        }
+
+        input[readonly] {
+            background: #f4f4f4;
+            color: #444;
+            cursor: not-allowed;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 28px;
+            padding: 14px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            background: #0a66c2;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #084f98;
+        }
+
+        button:focus-visible {
+            outline: 3px solid #9cc3ee;
+            outline-offset: 2px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 24px 18px 28px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .subtitle {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>TECHSTORE</h1>
+        <p class="subtitle">Vendor Registration Portal</p>
+
+        <form action="#" method="post">
+
+            <label for="vendorName">Vendor Name</label>
+            <input type="text" id="vendorName" name="vendorName"
+                   placeholder="Enter Vendor Name" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Enter Password" minlength="6" required>
+
+            <label for="email">Business Email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter Business Email" required>
+
+            <label for="website">Company Website</label>
+            <input type="url" id="website" name="website"
+                   placeholder="https://example.com">
+
+            <label for="search">Search Products</label>
+            <input type="search" id="search" name="search"
+                   placeholder="Search Products">
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity"
+                   value="1" min="1">
+
+            <label for="vendorId">Vendor ID</label>
+            <input type="text" id="vendorId" name="vendorId"
+                   value="TV1024">
+
+            <label for="gst">GST Number</label>
+            <input type="text" id="gst" name="gst"
+                   value="29ABCDE1234F1Z5" readonly>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
