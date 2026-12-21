@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gym Membership Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏋️ Gym Membership Portal</h1>
+
+        <img src="./images/Photo.jpg" alt="Gym">
+
+        <form action="./register.jsp" method="post" enctype="multipart/form-data">
+
+            <label>Member Name</label>
+
+            <input
+                type="text"
+                name="memberName"
+                placeholder="Enter Member Name"
+                pattern="[A-Z][a-z]{3,15}"
+                title="First letter must be capital and contain 4 to 16 letters"
+                required
+                autofocus>
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter Password"
+                pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[\W])[\w\W]{8,15}"
+                title="Password must contain uppercase, number and special character (8-15 characters)"
+                required>
+
+            <label>Gender</label>
+
+            <div class="gender">
+
+                <label>
+                    <input type="radio" name="gender" value="Male" checked>
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </label>
+
+            </div>
+
+            <label>Fitness Goals</label>
+
+            <div class="goals">
+
+                <div class="go">
+
+                    <label>
+                        <input type="checkbox" name="goal" value="Weight Loss">
+                        Weight Loss
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="goal" value="Muscle Gain">
+                        Muscle Gain
+                    </label>
+
+                </div>
+
+                <br>
+
+                <div class="go">
+
+                    <label>
+                        <input type="checkbox" name="goal" value="Strength">
+                        Strength
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="goal" value="Cardio">
+                        Cardio
+                    </label>
+
+                </div>
+
+            </div>
+
+            <label>Membership Plan</label>
+
+            <select name="membershipPlan" required>
+
+                <option value="">Select Plan</option>
+                <option value="Monthly">Monthly</option>
+                <option value="Quarterly">Quarterly</option>
+                <option value="Yearly">Yearly</option>
+
+            </select>
+
+            <label>Joining Date</label>
+
+            <input type="date" name="joiningDate">
+
+            <label>Workout Time</label>
+
+            <input type="time" name="workoutTime">
+
+            <label>Theme Color</label>
+
+            <input type="color" name="themeColor" value="#16A34A">
+
+            <label>Upload Medical Report</label>
+
+            <input
+                type="file"
+                name="medicalReport"
+                accept=".jpg,.png,.pdf">
+
+            <label>Health Notes</label>
+
+            <textarea
+                name="healthNotes"
+                rows="5"
+                placeholder="Enter your health details..."></textarea>
+
+            <label>BMI Meter</label>
+
+            <meter min="10" max="40" value="24" low="18" high="30"></meter>
+
+            <label>Registration Progress</label>
+
+            <progress max="100" value="70"></progress>
+
+            <hr>
+
+            <button type="submit" class="submit">
+                Join Now
+            </button>
+
+            <button type="reset" class="reset">
+                Reset
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
